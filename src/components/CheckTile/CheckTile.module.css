@@ -1,0 +1,39 @@
+.tile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-main);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 160ms ease, transform 160ms ease, background 160ms ease;
+}
+
+.tile:hover,
+.tile:focus-visible {
+  transform: translateY(-1px);
+  border-color: var(--color-accent-strong);
+}
+
+.marker {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--color-border-strong);
+  background: transparent;
+  flex: 0 0 auto;
+}
+
+.checked {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent-strong);
+}
+
+.checked .marker {
+  border-color: var(--color-accent-strong);
+  background: radial-gradient(circle, var(--color-accent-strong) 0 45%, transparent 46% 100%);
+}

@@ -1,0 +1,48 @@
+.button {
+  position: relative;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-pill);
+  padding: 0.85rem 1.15rem;
+  font: inherit;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease, opacity 180ms ease;
+  box-shadow: var(--shadow-soft);
+}
+
+.button:hover,
+.button:focus-visible {
+  transform: translateY(-1px);
+}
+
+.button:disabled {
+  cursor: wait;
+  opacity: 0.72;
+}
+
+.glow {
+  position: absolute;
+  inset: auto auto -18px -8px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.18);
+}
+
+.primary {
+  background: linear-gradient(135deg, var(--color-accent-strong), var(--color-accent));
+  color: var(--color-on-accent);
+}
+
+.secondary {
+  background: var(--color-surface);
+  color: var(--color-text-main);
+  border: 1px solid var(--color-border-strong);
+}
+
+.danger {
+  background: linear-gradient(135deg, var(--color-danger-strong), var(--color-danger));
+  color: #fff7f7;
+}

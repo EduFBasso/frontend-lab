@@ -1,0 +1,83 @@
+.field {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.boxWrap {
+  position: relative;
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+}
+
+.boxWrap input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.box {
+  width: 22px;
+  height: 22px;
+  border-radius: 7px;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.boxWrap input:focus-visible + .box {
+  box-shadow: 0 0 0 3px var(--color-accent-ring);
+  border-color: var(--color-accent-strong);
+}
+
+.boxWrap input:checked + .box {
+  background: linear-gradient(130deg, var(--color-accent-strong), var(--color-accent));
+  border-color: var(--color-accent-strong);
+}
+
+.boxWrap input:checked + .box::after {
+  content: '';
+  width: 10px;
+  height: 6px;
+  border-left: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(-45deg) translateY(-1px);
+}
+
+.content {
+  display: grid;
+  gap: 2px;
+}
+
+.content strong {
+  color: var(--color-text-main);
+}
+
+.content small {
+  color: var(--color-text-soft);
+}
+
+.content em {
+  color: var(--color-danger-ink);
+  font-style: normal;
+  font-size: 0.82rem;
+}
+
+.boxError .box {
+  border-color: var(--color-danger);
+}
+
+.disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.disabled .boxWrap input {
+  cursor: not-allowed;
+}

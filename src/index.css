@@ -1,0 +1,196 @@
+:root {
+  --font-body: 'Avenir Next', 'Segoe UI', sans-serif;
+  --font-heading: 'Baskerville', 'Iowan Old Style', serif;
+  --font-mono: 'SFMono-Regular', 'Cascadia Code', monospace;
+
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 8px 24px rgb(12 22 44 / 0.08);
+  --shadow-panel: 0 24px 70px rgb(15 23 42 / 0.12);
+}
+
+:root,
+:root[data-theme='blue'] {
+  --color-bg: #f3f7fb;
+  --color-bg-accent: radial-gradient(circle at top left, rgb(139 197 255 / 0.42), transparent 30%), radial-gradient(circle at bottom right, rgb(67 97 238 / 0.18), transparent 28%);
+  --color-panel: rgb(255 255 255 / 0.78);
+  --color-surface: #ffffff;
+  --color-surface-alt: #eaf2ff;
+  --color-input: #fdfefe;
+  --color-text-main: #132238;
+  --color-text-soft: #5b6b82;
+  --color-text-muted: #8192a8;
+  --color-border: rgb(26 75 140 / 0.12);
+  --color-border-strong: rgb(26 75 140 / 0.24);
+  --color-accent: #4d8cff;
+  --color-accent-strong: #155eef;
+  --color-accent-soft: rgb(77 140 255 / 0.14);
+  --color-accent-ring: rgb(77 140 255 / 0.18);
+  --color-on-accent: #f8fbff;
+  --color-success-soft: #dff5e9;
+  --color-success-ink: #10653d;
+  --color-warning-soft: #fff0cf;
+  --color-warning-ink: #9a5d00;
+  --color-danger: #e05666;
+  --color-danger-strong: #ba2339;
+  --color-danger-soft: #fde5e8;
+  --color-danger-ink: #8b2232;
+  --color-danger-ring: rgb(224 86 102 / 0.16);
+  --color-card-dark-top: #143459;
+  --color-card-dark-bottom: #0f223a;
+  --color-card-dark-border: rgb(147 197 253 / 0.18);
+  --color-card-dark-ink: #eef7ff;
+  --color-card-dark-soft: #a9bfd9;
+}
+
+:root[data-theme='green'] {
+  --color-bg: #edf6ef;
+  --color-bg-accent: radial-gradient(circle at top left, rgb(134 239 172 / 0.35), transparent 32%), radial-gradient(circle at bottom right, rgb(22 163 74 / 0.18), transparent 30%);
+  --color-panel: rgb(255 255 255 / 0.82);
+  --color-surface: #ffffff;
+  --color-surface-alt: #ebf8ef;
+  --color-input: #fbfffc;
+  --color-text-main: #173128;
+  --color-text-soft: #567064;
+  --color-text-muted: #7b9187;
+  --color-border: rgb(21 128 61 / 0.12);
+  --color-border-strong: rgb(21 128 61 / 0.25);
+  --color-accent: #2fb26f;
+  --color-accent-strong: #15803d;
+  --color-accent-soft: rgb(47 178 111 / 0.14);
+  --color-accent-ring: rgb(47 178 111 / 0.18);
+  --color-on-accent: #f4fff7;
+  --color-success-soft: #dbf8e5;
+  --color-success-ink: #165e35;
+  --color-warning-soft: #fff0cf;
+  --color-warning-ink: #8d6007;
+  --color-danger: #df5a63;
+  --color-danger-strong: #b42318;
+  --color-danger-soft: #fce9ea;
+  --color-danger-ink: #7f1d1d;
+  --color-danger-ring: rgb(223 90 99 / 0.16);
+  --color-card-dark-top: #183a2c;
+  --color-card-dark-bottom: #10271e;
+  --color-card-dark-border: rgb(134 239 172 / 0.16);
+  --color-card-dark-ink: #f2fff7;
+  --color-card-dark-soft: #a6cfb5;
+}
+
+:root[data-theme='pink'] {
+  --color-bg: #fff5f8;
+  --color-bg-accent: radial-gradient(circle at top left, rgb(251 182 206 / 0.44), transparent 34%), radial-gradient(circle at bottom right, rgb(190 24 93 / 0.15), transparent 28%);
+  --color-panel: rgb(255 255 255 / 0.8);
+  --color-surface: #ffffff;
+  --color-surface-alt: #fff0f6;
+  --color-input: #fffdfd;
+  --color-text-main: #3d1730;
+  --color-text-soft: #76596a;
+  --color-text-muted: #9a7d8d;
+  --color-border: rgb(190 24 93 / 0.12);
+  --color-border-strong: rgb(190 24 93 / 0.25);
+  --color-accent: #f05b95;
+  --color-accent-strong: #be185d;
+  --color-accent-soft: rgb(240 91 149 / 0.14);
+  --color-accent-ring: rgb(240 91 149 / 0.18);
+  --color-on-accent: #fff7fb;
+  --color-success-soft: #e7faef;
+  --color-success-ink: #0f6a4a;
+  --color-warning-soft: #fff0cf;
+  --color-warning-ink: #915d00;
+  --color-danger: #db4967;
+  --color-danger-strong: #b91c1c;
+  --color-danger-soft: #fde7eb;
+  --color-danger-ink: #8b2037;
+  --color-danger-ring: rgb(219 73 103 / 0.16);
+  --color-card-dark-top: #4b1838;
+  --color-card-dark-bottom: #321024;
+  --color-card-dark-border: rgb(251 182 206 / 0.17);
+  --color-card-dark-ink: #fff1f7;
+  --color-card-dark-soft: #d7adc2;
+}
+
+:root[data-theme='black'] {
+  --color-bg: #0d1117;
+  --color-bg-accent: radial-gradient(circle at top left, rgb(96 165 250 / 0.18), transparent 28%), radial-gradient(circle at bottom right, rgb(236 72 153 / 0.12), transparent 24%);
+  --color-panel: rgb(20 25 34 / 0.84);
+  --color-surface: #161b22;
+  --color-surface-alt: #202833;
+  --color-input: #121822;
+  --color-text-main: #f4f7fb;
+  --color-text-soft: #a3b0c2;
+  --color-text-muted: #7f8ea4;
+  --color-border: rgb(148 163 184 / 0.13);
+  --color-border-strong: rgb(148 163 184 / 0.25);
+  --color-accent: #60a5fa;
+  --color-accent-strong: #3b82f6;
+  --color-accent-soft: rgb(59 130 246 / 0.18);
+  --color-accent-ring: rgb(59 130 246 / 0.2);
+  --color-on-accent: #f5f9ff;
+  --color-success-soft: #153525;
+  --color-success-ink: #8ce0b1;
+  --color-warning-soft: #392c12;
+  --color-warning-ink: #ffd58a;
+  --color-danger: #fb7185;
+  --color-danger-strong: #f43f5e;
+  --color-danger-soft: #401826;
+  --color-danger-ink: #ffb4c1;
+  --color-danger-ring: rgb(244 63 94 / 0.17);
+  --color-card-dark-top: #111827;
+  --color-card-dark-bottom: #090d14;
+  --color-card-dark-border: rgb(255 255 255 / 0.08);
+  --color-card-dark-ink: #f8fafc;
+  --color-card-dark-soft: #a4afc0;
+}
+
+html {
+  font-size: 17px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--color-bg-accent), var(--color-bg);
+  color: var(--color-text-main);
+  font-family: var(--font-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+  color: var(--color-text-main);
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2.5rem, 5vw, 4.7rem);
+  line-height: 0.95;
+}
+
+h2 {
+  font-size: clamp(1.4rem, 2vw, 2rem);
+}
+
+a {
+  color: inherit;
+}
+
+* {
+  box-sizing: border-box;
+}
